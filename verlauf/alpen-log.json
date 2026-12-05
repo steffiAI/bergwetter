@@ -1,10 +1,9 @@
 {
- "run": "2026-12-05T15:46:40.487Z",
+ "run": "2026-12-05T22:43:55.953Z",
  "regions": {
   "AT-02": {
    "outlines": 28,
-   "2026-12-06": "HTTP 404",
-   "2026-12-05": "3 of 3 valid",
+   "2026-12-06": "3 of 3 valid",
    "bulletins": 3
   },
   "AT-03": {
@@ -21,80 +20,67 @@
   },
   "AT-05": {
    "outlines": 21,
-   "2026-12-06": "HTTP 404",
-   "2026-12-05": "3 of 3 valid",
+   "2026-12-06": "3 of 3 valid",
    "bulletins": 3
   },
   "AT-06": {
    "outlines": 28,
-   "2026-12-06": "HTTP 404",
-   "2026-12-05": "2 of 2 valid",
+   "2026-12-06": "2 of 2 valid",
    "bulletins": 2
   },
   "AT-07": {
    "outlines": 40,
-   "2026-12-06": "HTTP 404",
-   "2026-12-05": "6 of 6 valid",
+   "2026-12-06": "6 of 6 valid",
    "bulletins": 6
   },
   "AT-08": {
    "outlines": 9,
-   "2026-12-06": "HTTP 404",
-   "2026-12-05": "2 of 2 valid",
+   "2026-12-06": "2 of 2 valid",
    "bulletins": 2
   },
   "DE-BY": {
    "outlines": 10,
-   "2026-12-06": "HTTP 404",
-   "2026-12-05": "1 of 1 valid",
+   "2026-12-06": "1 of 1 valid",
    "bulletins": 1
   },
   "IT-32-BZ": {
    "outlines": 29,
-   "2026-12-06": "HTTP 404",
-   "2026-12-05": "3 of 3 valid",
+   "2026-12-06": "3 of 3 valid",
    "bulletins": 3
   },
   "IT-32-TN": {
    "outlines": 21,
-   "2026-12-06": "HTTP 404",
-   "2026-12-05": "3 of 3 valid",
+   "2026-12-06": "3 of 3 valid",
    "bulletins": 3
   },
   "IT-21": {
    "outlines": 14,
-   "2026-12-06": "HTTP 404",
-   "2026-12-05": "3 of 3 valid",
+   "2026-12-06": "3 of 3 valid",
    "bulletins": 3
   },
   "IT-23": {
    "outlines": 26,
-   "2026-12-06": "HTTP 404",
-   "2026-12-05": "2 of 2 valid",
+   "2026-12-06": "2 of 2 valid",
    "bulletins": 2
   },
   "IT-25": {
    "outlines": 12,
-   "2026-12-06": "HTTP 404",
-   "2026-12-05": "2 of 2 valid",
+   "2026-12-06": "2 of 2 valid",
    "bulletins": 2
   },
   "IT-34": {
    "outlines": 8,
-   "2026-12-06": "HTTP 404",
-   "2026-12-05": "2 of 2 valid",
+   "2026-12-06": "2 of 2 valid",
    "bulletins": 2
   },
   "IT-36": {
    "outlines": 7,
-   "2026-12-06": "HTTP 404",
-   "2026-12-05": "2 of 2 valid",
+   "2026-12-06": "2 of 2 valid",
    "bulletins": 2
   },
   "SI": {
    "outlines": 16,
-   "2026-12-06": "HTTP 404",
-   "2026-12-05": "1 of 1 valid",
+   "2026-12-06": "1 of 1 valid",
    "bulletins": 1
   }
  },
