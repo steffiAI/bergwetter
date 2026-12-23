@@ -10,10 +10,12 @@ header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex');
 $secure = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') || ($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https';
 $checks = [
-    [PHP_VERSION_ID >= 70400, 'PHP ' . PHP_VERSION, 'PHP is older than 7.4. Choose a newer version in Froxlor.'],
+    [PHP_VERSION_ID >= 70400, 'PHP ' . PHP_VERSION, 'PHP is older than 7.4. Choose a newer version in Hetzner konsoleH, under PHP.'],
     [function_exists('curl_multi_init') && function_exists('gzdecode'), 'The server can load the bulletins', 'PHP is missing curl or zlib.'],
+    [preg_match('/^(www\.)?bergwetter\.eu(:\d+)?$/i', $_SERVER['HTTP_HOST'] ?? '') === 1, 'This is bergwetter.eu', 'This is not bergwetter.eu. Open https://bergwetter.eu/install.php instead.'],
+    [!is_dir(__DIR__ . '/count') && !is_dir(__DIR__ . '/voice'), 'The folder belongs to Bergwetter only', 'This is the folder of your personal website. Nothing was changed. bergwetter.eu needs its own folder: send Claude a screenshot.'],
     [is_writable(__DIR__), 'This folder can be written', 'This folder cannot be written.'],
-    [$secure, 'The secure connection works', 'The secure connection (https) is missing. Turn on SSL in Froxlor, or wait a few minutes.'],
+    [$secure, 'The secure connection works', 'The secure connection (https) is missing. Turn it on in Hetzner konsoleH: click bergwetter.eu, then SSL/HTTPS. Or wait a few minutes.'],
 ];
 $ready = !in_array(false, array_column($checks, 0), true);
 $done = false;

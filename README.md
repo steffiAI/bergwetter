@@ -46,7 +46,7 @@ One HTML file with plain JavaScript, no build step and no dependencies.
 | `scripts/`, `.github/workflows/` | scheduled jobs that collect the avalanche bulletins |
 | `verlauf/lawinen.json` | daily snapshots for Switzerland (avalanche danger over time) |
 | `verlauf/alpen.json` | current bulletins for the rest of the Alps |
-| `neu/` | version 0.18, the complete package for a web server with PHP 7.4 or newer |
+| `neu/` | version 0.19, the complete package for a web server with PHP 7.4 or newer |
 | `neu/data/` | collects the avalanche bulletins on that server; replaces `scripts/` and the workflows |
 | `installer/` | packs `neu/` into one `install.php` for the web server |
 | `umzug/` | page for the old address after the move, hands the saved places over |

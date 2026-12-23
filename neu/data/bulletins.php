@@ -31,8 +31,13 @@ $refresh = function () use ($store, $name, $set, $file, $fetch, $due): void {
         return;
     }
     $busy = !flock($lock, LOCK_EX | LOCK_NB);
+    if ($busy && is_file($file)) {
+        // Another visitor started the refresh: answer with the saved bulletins, so the server stays free.
+        fclose($lock);
+        return;
+    }
     if ($busy) {
-        // Another visitor started the refresh: wait for that result instead of loading twice.
+        // Nothing saved yet: wait for the other visitor's result instead of loading twice.
         flock($lock, LOCK_EX);
     }
     clearstatcache();
