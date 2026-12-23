@@ -1356,13 +1356,15 @@ async function refreshSpot(spot) {
   if (entry.forecast) { loadCompare(spot, entry); loadPast(spot, entry); }
   fillCountry(spot);
   try {
-    const bulletin = await getBulletin(state.lang);
-    let feature = findBulletinFeature(bulletin, spot.lat, spot.lon);
+    // If the Swiss service does not answer, the bulletins of the other countries still show.
+    const bulletin = await getBulletin(state.lang).catch(() => null);
+    let feature = bulletin && findBulletinFeature(bulletin, spot.lat, spot.lon);
     if (!feature) {
       const alps = await getAlps(), until = item => Date.parse(item.properties && item.properties.validTime && item.properties.validTime.endTime) || Infinity, valid = since => ({ features: (alps.features || []).filter(item => until(item) > since) });
       // No valid one yet: take the last one, the app marks it as old.
       feature = findBulletinFeature(valid(Date.now()), spot.lat, spot.lon) || findBulletinFeature(valid(Date.now() - 172800000), spot.lat, spot.lon);
     }
+    if (!feature && !bulletin) throw new Error("no Swiss bulletin");
     entry.avalanche = feature ? { status: "ok", summary: summarizeBulletin(feature) } : { status: bulletin.features && bulletin.features.length ? "outside" : "none" };
   } catch (error) { if (!entry.avalanche || entry.avalanche.status !== "ok") entry.avalanche = { status: "error" }; }
   saveState();
