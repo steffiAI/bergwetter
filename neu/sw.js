@@ -1,5 +1,5 @@
 // Keeps the app itself available without signal. Weather data is cached by the page, not here.
-const CACHE = "bergwetter-app-20";
+const CACHE = "bergwetter-app-21";
 const SHELL = ["./", "index.html", "manifest.json", "icon-48.png", "icon-180.png", "icon-512.png", "winter.jpg", "front.png"];
 
 self.addEventListener("install", event => {
