@@ -1,102 +1,86 @@
 {
- "run": "2026-12-30T14:22:34.327Z",
+ "run": "2026-12-30T21:18:51.426Z",
  "regions": {
   "AT-02": {
    "outlines": 28,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "5 of 5 valid",
-   "bulletins": 5
+   "2026-12-31": "7 of 7 valid",
+   "bulletins": 7
   },
   "AT-03": {
    "outlines": 9,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "2 of 2 valid",
+   "2026-12-31": "2 of 2 valid",
    "bulletins": 2
   },
   "AT-04": {
    "outlines": 9,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "2 of 2 valid",
+   "2026-12-31": "2 of 2 valid",
    "bulletins": 2
   },
   "AT-05": {
    "outlines": 21,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "3 of 3 valid",
-   "bulletins": 3
+   "2026-12-31": "2 of 2 valid",
+   "bulletins": 2
   },
   "AT-06": {
    "outlines": 28,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "2 of 2 valid",
+   "2026-12-31": "2 of 2 valid",
    "bulletins": 2
   },
   "AT-07": {
    "outlines": 40,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "5 of 5 valid",
-   "bulletins": 5
+   "2026-12-31": "4 of 4 valid",
+   "bulletins": 4
   },
   "AT-08": {
    "outlines": 9,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "3 of 3 valid",
+   "2026-12-31": "3 of 3 valid",
    "bulletins": 3
   },
   "DE-BY": {
    "outlines": 10,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "2 of 2 valid",
+   "2026-12-31": "2 of 2 valid",
    "bulletins": 2
   },
   "IT-32-BZ": {
    "outlines": 29,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "3 of 3 valid",
+   "2026-12-31": "3 of 3 valid",
    "bulletins": 3
   },
   "IT-32-TN": {
    "outlines": 21,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "2 of 2 valid",
+   "2026-12-31": "2 of 2 valid",
    "bulletins": 2
   },
   "IT-21": {
    "outlines": 14,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "3 of 3 valid",
+   "2026-12-31": "3 of 3 valid",
    "bulletins": 3
   },
   "IT-23": {
    "outlines": 26,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "2 of 2 valid",
-   "bulletins": 2
+   "2026-12-31": "3 of 3 valid",
+   "bulletins": 3
   },
   "IT-25": {
    "outlines": 12,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "4 of 4 valid",
+   "2026-12-31": "4 of 4 valid",
    "bulletins": 4
   },
   "IT-34": {
    "outlines": 8,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "2 of 2 valid",
-   "bulletins": 2
+   "2026-12-31": "1 of 1 valid",
+   "bulletins": 1
   },
   "IT-36": {
    "outlines": 7,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "1 of 1 valid",
-   "bulletins": 1
+   "2026-12-31": "2 of 2 valid",
+   "bulletins": 2
   },
   "SI": {
    "outlines": 16,
-   "2026-12-31": "HTTP 404",
-   "2026-12-30": "2 of 2 valid",
-   "bulletins": 2
+   "2026-12-31": "3 of 3 valid",
+   "bulletins": 3
   }
  },
- "features": 43
+ "features": 45
 }
