@@ -1,83 +1,99 @@
 {
- "run": "2027-01-01T22:42:16.918Z",
+ "run": "2027-01-02T03:26:02.370Z",
  "regions": {
   "AT-02": {
    "outlines": 28,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "6 of 6 valid",
    "bulletins": 6
   },
   "AT-03": {
    "outlines": 9,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "2 of 2 valid",
    "bulletins": 2
   },
   "AT-04": {
    "outlines": 9,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "2 of 2 valid",
    "bulletins": 2
   },
   "AT-05": {
    "outlines": 21,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "3 of 3 valid",
    "bulletins": 3
   },
   "AT-06": {
    "outlines": 28,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "2 of 2 valid",
    "bulletins": 2
   },
   "AT-07": {
    "outlines": 40,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "4 of 4 valid",
    "bulletins": 4
   },
   "AT-08": {
    "outlines": 9,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "3 of 3 valid",
    "bulletins": 3
   },
   "DE-BY": {
    "outlines": 10,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "2 of 2 valid",
    "bulletins": 2
   },
   "IT-32-BZ": {
    "outlines": 29,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "2 of 2 valid",
    "bulletins": 2
   },
   "IT-32-TN": {
    "outlines": 21,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "2 of 2 valid",
    "bulletins": 2
   },
   "IT-21": {
    "outlines": 14,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "4 of 4 valid",
    "bulletins": 4
   },
   "IT-23": {
    "outlines": 26,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "3 of 3 valid",
    "bulletins": 3
   },
   "IT-25": {
    "outlines": 12,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "4 of 4 valid",
    "bulletins": 4
   },
   "IT-34": {
    "outlines": 8,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "1 of 1 valid",
    "bulletins": 1
   },
   "IT-36": {
    "outlines": 7,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "2 of 2 valid",
    "bulletins": 2
   },
   "SI": {
    "outlines": 16,
+   "2027-01-03": "HTTP 404",
    "2027-01-02": "2 of 2 valid",
    "bulletins": 2
   }
